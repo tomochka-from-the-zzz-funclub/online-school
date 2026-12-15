@@ -32,4 +32,4 @@ pytest
 ONLINE_SCHOOL_ENVIRONMENT=development
 ONLINE_SCHOOL_APP_CONFIG=config/app.toml
 ONLINE_SCHOOL_ANALYZERS_CONFIG=config/analyzers.toml
-```
+```bash

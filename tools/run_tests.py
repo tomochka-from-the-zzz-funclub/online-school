@@ -15,7 +15,15 @@ import traceback
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_DIRS = ("tests/similarity", "tests/evaluation", "tests/benchmark", "tests/corpus")
+DEFAULT_DIRS = (
+    "tests/similarity",
+    "tests/evaluation",
+    "tests/benchmark",
+    "tests/corpus",
+    "tests/jobs",
+    "tests/storage",
+    "tests/cli",
+)
 
 
 def _load_module(path: Path, unique_name: str):

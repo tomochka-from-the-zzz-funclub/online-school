@@ -22,6 +22,8 @@ DEFAULT_DIRS = (
     "tests/corpus",
     "tests/jobs",
     "tests/storage",
+    "tests/plugins",
+    "tests/decisions",
     "tests/cli",
 )
 

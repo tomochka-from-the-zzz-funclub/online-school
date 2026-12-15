@@ -110,7 +110,8 @@ def test_recover_marks_unfinished_interrupted():
 
     restarted = _service(store, ScriptedAdapter("ok"))
     recovered = restarted.recover()
-    assert [job.job_id for job in recovered] == [enqueue.job.job_id]
+    assert recovered["interrupted"] == [enqueue.job.job_id]
+    assert recovered["confirmed"] == []
     stored = store.get_job(enqueue.job.job_id)
     assert stored is not None and stored.status is JobStatus.FAILED
     assert stored.error_code == "interrupted"

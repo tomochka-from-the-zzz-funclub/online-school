@@ -25,3 +25,11 @@ pytest
 ```
 
 `data/*.jsonl` и `data/assignments.json` содержат демонстрационные записи. Замените их файлами, выданными преподавателем. Принятый студенческий код нигде не исполняется.
+
+## Пример .env
+
+```bash
+ONLINE_SCHOOL_ENVIRONMENT=development
+ONLINE_SCHOOL_APP_CONFIG=config/app.toml
+ONLINE_SCHOOL_ANALYZERS_CONFIG=config/analyzers.toml
+```

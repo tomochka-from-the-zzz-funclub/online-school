@@ -1,0 +1,212 @@
+{
+  "sub-101": {
+    "family_id": "f-lab1-a",
+    "variant": "base",
+    "derived_from": null,
+    "note": "Исходное решение семьи A"
+  },
+  "sub-101b": {
+    "family_id": "f-lab1-a",
+    "variant": "resubmission",
+    "derived_from": "sub-101",
+    "note": "Повторная сдача того же студента: добавлена ветка нуля"
+  },
+  "sub-102": {
+    "family_id": "f-lab1-a",
+    "variant": "copy",
+    "derived_from": "sub-101",
+    "note": "Точная копия base семьи A"
+  },
+  "sub-103": {
+    "family_id": "f-lab1-a",
+    "variant": "formatting",
+    "derived_from": "sub-101",
+    "note": "Изменено форматирование: пустая строка и пробелы в print"
+  },
+  "sub-104": {
+    "family_id": "f-lab1-a",
+    "variant": "renamed",
+    "derived_from": "sub-101",
+    "note": "Переименованы переменные value->num, total->acc"
+  },
+  "sub-105": {
+    "family_id": "f-lab1-b",
+    "variant": "base",
+    "derived_from": null,
+    "note": "Независимое решение семьи B"
+  },
+  "sub-106": {
+    "family_id": "f-lab1-b",
+    "variant": "renamed",
+    "derived_from": "sub-105",
+    "note": "Переименованы переменные digits->number, ch->symbol, total->acc"
+  },
+  "sub-107": {
+    "family_id": "f-lab1-b",
+    "variant": "copy",
+    "derived_from": "sub-105",
+    "note": "Точная копия base семьи B"
+  },
+  "sub-108": {
+    "family_id": "f-lab1-c",
+    "variant": "base",
+    "derived_from": null,
+    "note": "Независимое решение семьи C"
+  },
+  "sub-109": {
+    "family_id": "f-lab1-c",
+    "variant": "copy",
+    "derived_from": "sub-108",
+    "note": "Точная копия base семьи C"
+  },
+  "sub-110": {
+    "family_id": "f-lab1-c",
+    "variant": "formatting",
+    "derived_from": "sub-108",
+    "note": "Изменено форматирование: убрана пустая строка, пробелы в print"
+  },
+  "sub-111": {
+    "family_id": "f-lab1-tpl-1",
+    "variant": "template_base",
+    "derived_from": null,
+    "note": "Разрешённый шаблон без изменений + простое тело"
+  },
+  "sub-112": {
+    "family_id": "f-lab1-tpl-2",
+    "variant": "template_base",
+    "derived_from": null,
+    "note": "Разрешённый шаблон без изменений + простое тело"
+  },
+  "sub-113": {
+    "family_id": "f-lab1-tpl-3",
+    "variant": "template_base",
+    "derived_from": null,
+    "note": "Строка шаблона набрана с большой буквы (N = int(input())) и не совпадает с разрешённой дословно"
+  },
+  "sub-114": {
+    "family_id": "f-lab1-broken",
+    "variant": "broken",
+    "derived_from": null,
+    "note": "Код с SyntaxError: незакрытая скобка и обрыв"
+  },
+  "sub-201": {
+    "family_id": "f-lab2-a",
+    "variant": "base",
+    "derived_from": null,
+    "note": "Исходное решение семьи A"
+  },
+  "sub-201b": {
+    "family_id": "f-lab2-a",
+    "variant": "resubmission",
+    "derived_from": "sub-201",
+    "note": "Повторная сдача: добавлена ветка пустого ввода"
+  },
+  "sub-202": {
+    "family_id": "f-lab2-a",
+    "variant": "copy",
+    "derived_from": "sub-201",
+    "note": "Точная копия base семьи A"
+  },
+  "sub-203": {
+    "family_id": "f-lab2-a",
+    "variant": "renamed",
+    "derived_from": "sub-201",
+    "note": "Переименованы переменные words->tokens, counts->freq, word->token"
+  },
+  "sub-204": {
+    "family_id": "f-lab2-b",
+    "variant": "base",
+    "derived_from": null,
+    "note": "Независимое решение семьи B"
+  },
+  "sub-205": {
+    "family_id": "f-lab2-b",
+    "variant": "formatting",
+    "derived_from": "sub-204",
+    "note": "Изменено форматирование: добавлены пустые строки"
+  },
+  "sub-206": {
+    "family_id": "f-lab2-b",
+    "variant": "copy",
+    "derived_from": "sub-204",
+    "note": "Точная копия base семьи B"
+  },
+  "sub-207": {
+    "family_id": "f-lab2-tpl-1",
+    "variant": "template_base",
+    "derived_from": null,
+    "note": "Разрешённый шаблон + простое тело"
+  },
+  "sub-208": {
+    "family_id": "f-lab2-tpl-2",
+    "variant": "template_base",
+    "derived_from": null,
+    "note": "Разрешённый шаблон + простое тело"
+  },
+  "sub-209": {
+    "family_id": "f-lab2-broken",
+    "variant": "broken",
+    "derived_from": null,
+    "note": "Код с SyntaxError: пропущено двоеточие"
+  },
+  "sub-301": {
+    "family_id": "f-lab3-a",
+    "variant": "base",
+    "derived_from": null,
+    "note": "Исходное решение семьи A"
+  },
+  "sub-301b": {
+    "family_id": "f-lab3-a",
+    "variant": "resubmission",
+    "derived_from": "sub-301",
+    "note": "Повторная сдача: тернарник заменён на if/else"
+  },
+  "sub-302": {
+    "family_id": "f-lab3-a",
+    "variant": "copy",
+    "derived_from": "sub-301",
+    "note": "Точная копия base семьи A"
+  },
+  "sub-303": {
+    "family_id": "f-lab3-b",
+    "variant": "base",
+    "derived_from": null,
+    "note": "Независимое решение семьи B (только круглые скобки)"
+  },
+  "sub-304": {
+    "family_id": "f-lab3-b",
+    "variant": "renamed",
+    "derived_from": "sub-303",
+    "note": "Переименованы переменные depth->counter, line->data, symbol->ch, valid->ok"
+  },
+  "sub-305": {
+    "family_id": "f-lab3-b",
+    "variant": "formatting",
+    "derived_from": "sub-303",
+    "note": "Изменено форматирование: пустые строки и пробелы в print"
+  },
+  "sub-306": {
+    "family_id": "f-lab3-tpl-1",
+    "variant": "template_base",
+    "derived_from": null,
+    "note": "Разрешённый шаблон + простое тело"
+  },
+  "sub-307": {
+    "family_id": "f-lab3-tpl-2",
+    "variant": "template_base",
+    "derived_from": null,
+    "note": "Разрешённый шаблон + простое тело"
+  },
+  "sub-308": {
+    "family_id": "f-lab3-tpl-3",
+    "variant": "template_base",
+    "derived_from": null,
+    "note": "Разрешённый шаблон + простое тело"
+  },
+  "sub-309": {
+    "family_id": "f-lab3-empty",
+    "variant": "empty",
+    "derived_from": null,
+    "note": "Код отсутствует: признаки пустые"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "seed": 42,
+  "generator": "scripts/generate_corpus.py",
+  "counts": {
+    "submissions": 35,
+    "unique_students": 32,
+    "pairs": 192,
+    "derivation_relation_pairs": 28,
+    "template_only_pairs": 7,
+    "assignments": 3,
+    "split": {
+      "tuning": 55,
+      "cross_split": 98,
+      "eval": 39
+    }
+  },
+  "label_semantics": {
+    "derivation_relation": "оба варианта происходят из одного исходного решения (одинаковый family_id)",
+    "template_only": "семьи различны, оба решения построены на разрешённом шаблоне задания: шаблон - единственное общее происхождение",
+    "negative": "семьи различны и хотя бы одно решение не построено на шаблоне",
+    "note": "метки описывают происхождение примера, а не вердикт о плагиате"
+  },
+  "split": {
+    "rule": "пары попадают в tuning/eval только когда обе семьи из одного набора; иначе cross_split и исключаются из настройки и оценки",
+    "tuning_families": [
+      "f-lab1-a",
+      "f-lab1-c",
+      "f-lab1-tpl-1",
+      "f-lab1-tpl-3",
+      "f-lab2-a",
+      "f-lab3-b",
+      "f-lab3-empty"
+    ],
+    "eval_families": [
+      "f-lab1-b",
+      "f-lab1-broken",
+      "f-lab1-tpl-2",
+      "f-lab2-b",
+      "f-lab2-broken",
+      "f-lab2-tpl-1",
+      "f-lab2-tpl-2",
+      "f-lab3-a",
+      "f-lab3-tpl-1",
+      "f-lab3-tpl-2",
+      "f-lab3-tpl-3"
+    ]
+  },
+  "repeated_versions": [
+    {
+      "student_id": "student-101",
+      "assignment_id": "lab-001",
+      "submission_ids": [
+        "sub-101",
+        "sub-101b"
+      ]
+    },
+    {
+      "student_id": "student-201",
+      "assignment_id": "lab-002",
+      "submission_ids": [
+        "sub-201",
+        "sub-201b"
+      ]
+    },
+    {
+      "student_id": "student-301",
+      "assignment_id": "lab-003",
+      "submission_ids": [
+        "sub-301",
+        "sub-301b"
+      ]
+    }
+  ]
+}

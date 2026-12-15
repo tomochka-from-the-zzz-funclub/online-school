@@ -1,0 +1,12 @@
+[application]
+name = "online-school"
+environment = "development"
+
+[paths]
+data_dir = "data"
+submissions_file = "data/submissions.jsonl"
+invalid_submissions_file = "data/invalid_submissions.jsonl"
+assignments_file = "data/assignments.json"
+
+[logging]
+config_file = "config/logging.toml"

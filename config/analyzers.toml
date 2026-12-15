@@ -1,0 +1,10 @@
+[analyzers]
+default = "length"
+
+[analyzers.length]
+enabled = true
+version = "1.0.0"
+
+[analyzers.template]
+enabled = true
+version = "1.0.0"
